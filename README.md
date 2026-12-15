@@ -5,11 +5,12 @@ A tiny window-snapping helper for LXQt (and other X11 desktops using Openbox or 
  
 Drag a window by its title bar and release it at edges, it will resize just like in windows or on mac, using a tool like [rectangle](https://rectangleapp.com/)
 
+https://github.com/user-attachments/assets/721e3053-557d-4014-8d88-66f86d6fc18f
+
 Dragging a snapped window away gives it back its original size.
 Panels are respected, and on multi-monitor setups it snaps to the monitor under the pointer.
  
 ## Install
- 
 Put `lxsnap.c` and `install.sh` in the same folder, then run:
  
 ```sh
