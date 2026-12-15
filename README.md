@@ -1,5 +1,5 @@
 # lxsnap
-A tiny window-snapping helper for LXQt (and other X11 desktops using Openbox or similar). It uses no CPU while idle and a few MB of RAM at most.
+A tiny window-snapping helper for LXQt (and other X11 desktops using Openbox or similar). It uses no CPU while idle and a few KB of RAM at most.
 
 ## What it does
  
